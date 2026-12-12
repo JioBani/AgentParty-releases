@@ -1,7 +1,7 @@
 {
   "_about": "Single source of truth for model routing, leaderboard metrics and reasoning control. Anthropic is native on Claude Code and uses local Claude OAuth on Codex; OpenAI is native on Codex and uses local Codex OAuth on Claude Code; provider=openrouter models use OpenRouter on either harness. The selected harness process never changes. Add a model by adding one entry, then run `npm run catalog:publish` to ship it to all users without an app release (docs/기획 노트 — 원격 모델 카탈로그.md).",
   "schemaVersion": 1,
-  "revision": 2026111901,
+  "revision": 2026121201,
   "models": [
     {
       "id": "claude-fable-5-2[1m]",
@@ -406,6 +406,59 @@
       }
     },
     {
+      "id": "GPT-6.3 Astra",
+      "label": "GPT-6.3 Astra",
+      "provider": "openai",
+      "codexModel": "gpt-6.3-astra",
+      "runtimeModel": "claude-gpt-6.3-astra",
+      "subscription": true,
+      "description": "OpenAI's latest frontier model for the hardest projects, at the same per-token price as GPT-6.2 Astra, with audio input added. Both harnesses use the signed-in Codex/ChatGPT subscription. Needs Codex CLI 0.177 or newer.",
+      "context": "272K",
+      "perf": 5,
+      "costTier": 5,
+      "inPerM": 8,
+      "outPerM": 40,
+      "ioPerM": 16,
+      "cacheReadPerM": 0.4,
+      "cacheWritePerM": 10,
+      "serviceTierPricing": {
+        "priority": {
+          "inPerM": 16,
+          "cacheReadPerM": 0.8,
+          "cacheWritePerM": 20,
+          "outPerM": 80
+        },
+        "fast": {
+          "inPerM": 16,
+          "cacheReadPerM": 0.8,
+          "cacheWritePerM": 20,
+          "outPerM": 80
+        }
+      },
+      "longContextPricing": {
+        "thresholdTokens": 272000,
+        "inputMultiplier": 2,
+        "outputMultiplier": 1.5
+      },
+      "reasoning": {
+        "effort": {
+          "options": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "default": "medium"
+        }
+      },
+      "vision": {
+        "image": true,
+        "maxImages": 20,
+        "maxBytesPerImage": 5242880
+      }
+    },
+    {
       "id": "GPT-6.2 Astra",
       "label": "GPT-6.2 Astra",
       "provider": "openai",
@@ -419,18 +472,18 @@
       "inPerM": 8,
       "outPerM": 40,
       "ioPerM": 16,
-      "cacheReadPerM": 0.8,
+      "cacheReadPerM": 0.4,
       "cacheWritePerM": 10,
       "serviceTierPricing": {
         "priority": {
           "inPerM": 16,
-          "cacheReadPerM": 1.6,
+          "cacheReadPerM": 0.8,
           "cacheWritePerM": 20,
           "outPerM": 80
         },
         "fast": {
           "inPerM": 16,
-          "cacheReadPerM": 1.6,
+          "cacheReadPerM": 0.8,
           "cacheWritePerM": 20,
           "outPerM": 80
         }
