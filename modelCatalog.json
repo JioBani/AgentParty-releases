@@ -1,7 +1,7 @@
 {
   "_about": "Single source of truth for model routing, leaderboard metrics and reasoning control. Anthropic is native on Claude Code and uses local Claude OAuth on Codex; OpenAI is native on Codex and uses local Codex OAuth on Claude Code; provider=openrouter models use OpenRouter on either harness. The selected harness process never changes. Add a model by adding one entry, then run `npm run catalog:publish` to ship it to all users without an app release (docs/기획 노트 — 원격 모델 카탈로그.md).",
   "schemaVersion": 1,
-  "revision": 2026122203,
+  "revision": 2026122204,
   "models": [
     {
       "id": "claude-fable-5-2[1m]",
@@ -1784,12 +1784,12 @@
     },
     {
       "id": "Gemini 3.x Pro",
-      "label": "Gemini 3.x Pro",
+      "label": "Gemini 3.1 Pro",
       "provider": "openrouter",
       "runtimeModel": "claude-gemini-pro",
       "orModelId": "google/gemini-3.1-pro-preview",
       "subscription": false,
-      "description": "AgentParty router alias for google/gemini-3.1-pro-preview.",
+      "description": "Gemini 3.1 Pro (preview) through OpenRouter as google/gemini-3.1-pro-preview.",
       "context": "1.05M",
       "perf": 2,
       "costTier": 4,
