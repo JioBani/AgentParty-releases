@@ -1,7 +1,7 @@
 {
   "_about": "Single source of truth for model routing, leaderboard metrics and reasoning control. Anthropic is native on Claude Code and uses local Claude OAuth on Codex; OpenAI is native on Codex and uses local Codex OAuth on Claude Code; provider=openrouter models use OpenRouter on either harness. The selected harness process never changes. Add a model by adding one entry, then run `npm run catalog:publish` to ship it to all users without an app release (docs/기획 노트 — 원격 모델 카탈로그.md).",
   "schemaVersion": 1,
-  "revision": 2026122201,
+  "revision": 2026122202,
   "models": [
     {
       "id": "claude-fable-5-2[1m]",
@@ -265,6 +265,34 @@
             "disabled"
           ],
           "default": "disabled"
+        }
+      },
+      "vision": {
+        "image": true,
+        "maxImages": 20,
+        "maxBytesPerImage": 5242880
+      }
+    },
+    {
+      "id": "claude-sonnet-5-6",
+      "label": "Sonnet 5.6",
+      "provider": "anthropic",
+      "subscription": true,
+      "claudeSubscriptionModel": "claude-sonnet-5-6",
+      "description": "Latest Sonnet, released 21 Dec 2026, for everyday coding and well-scoped work. 1M context at standard pricing, 128K output, adaptive thinking. Requires Claude Code 2.1.354 or newer.",
+      "context": "1M",
+      "inPerM": 2,
+      "outPerM": 10,
+      "cacheReadPerM": 0.1,
+      "cacheWritePerM": 2.5,
+      "reasoning": {
+        "effort": {
+          "options": ["low", "medium", "high", "xhigh", "max"],
+          "default": "medium"
+        },
+        "thinking": {
+          "modes": ["adaptive"],
+          "default": "adaptive"
         }
       },
       "vision": {
