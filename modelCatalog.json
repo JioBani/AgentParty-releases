@@ -1,7 +1,7 @@
 {
   "_about": "Single source of truth for model routing, leaderboard metrics and reasoning control. Anthropic is native on Claude Code and uses local Claude OAuth on Codex; OpenAI is native on Codex and uses local Codex OAuth on Claude Code; provider=openrouter models use OpenRouter on either harness. The selected harness process never changes. Add a model by adding one entry, then run `npm run catalog:publish` to ship it to all users without an app release (docs/기획 노트 — 원격 모델 카탈로그.md).",
   "schemaVersion": 1,
-  "revision": 2026122205,
+  "revision": 2026122301,
   "models": [
     {
       "id": "claude-fable-5-2[1m]",
@@ -2328,6 +2328,518 @@
           "default": "high"
         }
       },
+      "vision": {
+        "image": true
+      }
+    },
+    {
+      "id": "DeepSeek V4.1 Flash Fireworks",
+      "label": "DeepSeek V4.1 Flash (Fireworks)",
+      "provider": "fireworks",
+      "runtimeModel": "claude-fireworks-deepseek-v4p1-flash",
+      "fireworksModel": "accounts/fireworks/models/deepseek-v4p1-flash",
+      "fireworksResponsesApi": true,
+      "subscription": false,
+      "context": "1M",
+      "vision": {
+        "image": true
+      }
+    },
+    {
+      "id": "DeepSeek V4.1 Flash 1017 Fireworks",
+      "label": "DeepSeek V4.1 Flash 1017 (Fireworks)",
+      "provider": "fireworks",
+      "runtimeModel": "claude-fireworks-deepseek-v4p1-flash-1017",
+      "fireworksModel": "accounts/fireworks/models/deepseek-v4p1-flash-1017",
+      "fireworksResponsesApi": true,
+      "subscription": false,
+      "context": "1M",
+      "inPerM": 0.3,
+      "cacheReadPerM": 0.006,
+      "outPerM": 1.2,
+      "ioPerM": 0.525,
+      "vision": {
+        "image": true
+      }
+    },
+    {
+      "id": "DeepSeek V4.1 Flash 1017 Flex Fireworks",
+      "label": "DeepSeek V4.1 Flash 1017 Flex (Fireworks)",
+      "provider": "fireworks",
+      "runtimeModel": "claude-fireworks-deepseek-v4p1-flash-1017-flex",
+      "fireworksModel": "accounts/fireworks/routers/deepseek-v4p1-flash-1017-flex",
+      "fireworksResponsesApi": true,
+      "subscription": false,
+      "context": "1M",
+      "inPerM": 0.15,
+      "cacheReadPerM": 0.003,
+      "outPerM": 0.6,
+      "ioPerM": 0.2625,
+      "vision": {
+        "image": true
+      }
+    },
+    {
+      "id": "DeepSeek V4.1 Flash 1017 Ultra-fast Fireworks",
+      "label": "DeepSeek V4.1 Flash 1017 Ultra-fast (Fireworks)",
+      "provider": "fireworks",
+      "runtimeModel": "claude-fireworks-deepseek-v4p1-flash-1017-ultrafast",
+      "fireworksModel": "accounts/fireworks/routers/deepseek-v4p1-flash-1017-ultrafast",
+      "fireworksResponsesApi": true,
+      "subscription": false,
+      "context": "1M",
+      "inPerM": 1.2,
+      "cacheReadPerM": 0.024,
+      "outPerM": 4.8,
+      "ioPerM": 2.1,
+      "vision": {
+        "image": true
+      }
+    },
+    {
+      "id": "DeepSeek V4.1 Flash 1214 Fireworks",
+      "label": "DeepSeek V4.1 Flash 1214 (Fireworks)",
+      "provider": "fireworks",
+      "runtimeModel": "claude-fireworks-deepseek-v4p1-flash-1214",
+      "fireworksModel": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+      "fireworksResponsesApi": true,
+      "subscription": false,
+      "context": "1M",
+      "inPerM": 0.15,
+      "cacheReadPerM": 0.003,
+      "outPerM": 0.6,
+      "ioPerM": 0.2625,
+      "vision": {
+        "image": true
+      }
+    },
+    {
+      "id": "DeepSeek V4.1 Flash 1214 Flex Fireworks",
+      "label": "DeepSeek V4.1 Flash 1214 Flex (Fireworks)",
+      "provider": "fireworks",
+      "runtimeModel": "claude-fireworks-deepseek-v4p1-flash-1214-flex",
+      "fireworksModel": "accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex",
+      "fireworksResponsesApi": true,
+      "subscription": false,
+      "context": "1M",
+      "inPerM": 0.075,
+      "cacheReadPerM": 0,
+      "outPerM": 0.6,
+      "ioPerM": 0.20625,
+      "vision": {
+        "image": true
+      }
+    },
+    {
+      "id": "DeepSeek V4.1 Flash 1214 Ultra-fast Fireworks",
+      "label": "DeepSeek V4.1 Flash 1214 Ultra-fast (Fireworks)",
+      "provider": "fireworks",
+      "runtimeModel": "claude-fireworks-deepseek-v4p1-flash-1214-ultrafast",
+      "fireworksModel": "accounts/fireworks/routers/deepseek-v4p1-flash-1214-ultrafast",
+      "fireworksResponsesApi": true,
+      "subscription": false,
+      "context": "1M",
+      "inPerM": 0.375,
+      "cacheReadPerM": 0.0075,
+      "outPerM": 1.5,
+      "ioPerM": 0.65625,
+      "vision": {
+        "image": true
+      }
+    },
+    {
+      "id": "DeepSeek V4.1 Flash 1214 US Fireworks",
+      "label": "DeepSeek V4.1 Flash 1214 US (Fireworks)",
+      "provider": "fireworks",
+      "runtimeModel": "claude-fireworks-deepseek-v4p1-flash-1214-us",
+      "fireworksModel": "accounts/fireworks/routers/deepseek-v4p1-flash-1214-us",
+      "fireworksResponsesApi": true,
+      "subscription": false,
+      "context": "1M",
+      "inPerM": 0.1875,
+      "cacheReadPerM": 0.00375,
+      "outPerM": 0.75,
+      "ioPerM": 0.328125,
+      "vision": {
+        "image": true
+      }
+    },
+    {
+      "id": "Ember 1 Fireworks",
+      "label": "Ember 1 (Fireworks)",
+      "provider": "fireworks",
+      "runtimeModel": "claude-fireworks-ember-1",
+      "fireworksModel": "accounts/fireworks/models/ember-1",
+      "fireworksResponsesApi": true,
+      "subscription": false,
+      "context": "1M",
+      "vision": {
+        "image": true
+      }
+    },
+    {
+      "id": "GLM 5.3 Fireworks",
+      "label": "GLM 5.3 (Fireworks)",
+      "provider": "fireworks",
+      "runtimeModel": "claude-fireworks-glm-5p3",
+      "fireworksModel": "accounts/fireworks/models/glm-5p3",
+      "fireworksResponsesApi": true,
+      "subscription": false,
+      "context": "1M",
+      "inPerM": 1.4,
+      "cacheReadPerM": 0.26,
+      "outPerM": 4.4,
+      "ioPerM": 2.15,
+      "vision": {
+        "image": false
+      }
+    },
+    {
+      "id": "GLM 5.3 Fast Fireworks",
+      "label": "GLM 5.3 Fast (Fireworks)",
+      "provider": "fireworks",
+      "runtimeModel": "claude-fireworks-glm-5p3-fast",
+      "fireworksModel": "accounts/fireworks/routers/glm-5p3-fast",
+      "fireworksResponsesApi": true,
+      "subscription": false,
+      "context": "1M",
+      "inPerM": 2.1,
+      "cacheReadPerM": 0.39,
+      "outPerM": 6.6,
+      "ioPerM": 3.225,
+      "vision": {
+        "image": false
+      }
+    },
+    {
+      "id": "GLM 5.3 Flash Fireworks",
+      "label": "GLM 5.3 Flash (Fireworks)",
+      "provider": "fireworks",
+      "runtimeModel": "claude-fireworks-glm-5p3-flash",
+      "fireworksModel": "accounts/fireworks/models/glm-5p3-flash",
+      "fireworksResponsesApi": true,
+      "subscription": false,
+      "context": "1M",
+      "inPerM": 0.15,
+      "cacheReadPerM": 0.03,
+      "outPerM": 0.5,
+      "ioPerM": 0.2375,
+      "vision": {
+        "image": true
+      }
+    },
+    {
+      "id": "GLM 5.3 Flash Flex Fireworks",
+      "label": "GLM 5.3 Flash Flex (Fireworks)",
+      "provider": "fireworks",
+      "runtimeModel": "claude-fireworks-glm-5p3-flash-flex",
+      "fireworksModel": "accounts/fireworks/routers/glm-5p3-flash-flex",
+      "fireworksResponsesApi": true,
+      "subscription": false,
+      "context": "1M",
+      "inPerM": 0.075,
+      "cacheReadPerM": 0.015,
+      "outPerM": 0.25,
+      "ioPerM": 0.11875,
+      "vision": {
+        "image": true
+      }
+    },
+    {
+      "id": "GLM 5.3 Flash Ultra-fast Fireworks",
+      "label": "GLM 5.3 Flash Ultra-fast (Fireworks)",
+      "provider": "fireworks",
+      "runtimeModel": "claude-fireworks-glm-5p3-flash-ultrafast",
+      "fireworksModel": "accounts/fireworks/routers/glm-5p3-flash-ultrafast",
+      "fireworksResponsesApi": true,
+      "subscription": false,
+      "context": "1M",
+      "vision": {
+        "image": true
+      }
+    },
+    {
+      "id": "GLM 5.3 Flex Fireworks",
+      "label": "GLM 5.3 Flex (Fireworks)",
+      "provider": "fireworks",
+      "runtimeModel": "claude-fireworks-glm-5p3-flex",
+      "fireworksModel": "accounts/fireworks/routers/glm-5p3-flex",
+      "fireworksResponsesApi": true,
+      "subscription": false,
+      "context": "1M",
+      "inPerM": 0.7,
+      "cacheReadPerM": 0.13,
+      "outPerM": 2.2,
+      "ioPerM": 1.075,
+      "vision": {
+        "image": false
+      }
+    },
+    {
+      "id": "Hy4 Flash Fireworks",
+      "label": "Hy4 Flash (Fireworks)",
+      "provider": "fireworks",
+      "runtimeModel": "claude-fireworks-hy4-flash",
+      "fireworksModel": "accounts/fireworks/models/hy4-flash",
+      "fireworksResponsesApi": true,
+      "subscription": false,
+      "context": "512K",
+      "inPerM": 0.07,
+      "cacheReadPerM": 0.003,
+      "outPerM": 0.281,
+      "ioPerM": 0.12275,
+      "vision": {
+        "image": true
+      }
+    },
+    {
+      "id": "Inkling 2 Mini Fireworks",
+      "label": "Inkling 2 Mini (Fireworks)",
+      "provider": "fireworks",
+      "runtimeModel": "claude-fireworks-inkling-2-mini",
+      "fireworksModel": "accounts/fireworks/models/inkling-2-mini",
+      "fireworksResponsesApi": true,
+      "subscription": false,
+      "context": "1M",
+      "vision": {
+        "image": true
+      }
+    },
+    {
+      "id": "Inkling 2 Small Fireworks",
+      "label": "Inkling 2 Small (Fireworks)",
+      "provider": "fireworks",
+      "runtimeModel": "claude-fireworks-inkling-2-small",
+      "fireworksModel": "accounts/fireworks/models/inkling-2-small",
+      "fireworksResponsesApi": true,
+      "subscription": false,
+      "context": "1M",
+      "vision": {
+        "image": true
+      }
+    },
+    {
+      "id": "Kimi K3 Fireworks",
+      "label": "Kimi K3 (Fireworks)",
+      "provider": "fireworks",
+      "runtimeModel": "claude-fireworks-kimi-k3",
+      "fireworksModel": "accounts/fireworks/models/kimi-k3",
+      "fireworksResponsesApi": true,
+      "subscription": false,
+      "context": "1M",
+      "inPerM": 3,
+      "cacheReadPerM": 0.3,
+      "outPerM": 15,
+      "ioPerM": 6.0,
+      "vision": {
+        "image": true
+      }
+    },
+    {
+      "id": "Kimi K3 Fast Fireworks",
+      "label": "Kimi K3 Fast (Fireworks)",
+      "provider": "fireworks",
+      "runtimeModel": "claude-fireworks-kimi-k3-fast",
+      "fireworksModel": "accounts/fireworks/routers/kimi-k3-fast",
+      "fireworksResponsesApi": true,
+      "subscription": false,
+      "context": "1M",
+      "inPerM": 4.5,
+      "cacheReadPerM": 0.45,
+      "outPerM": 22.5,
+      "ioPerM": 9.0,
+      "vision": {
+        "image": true
+      }
+    },
+    {
+      "id": "Kimi K3.1 Pro Fireworks",
+      "label": "Kimi K3.1 Pro (Fireworks)",
+      "provider": "fireworks",
+      "runtimeModel": "claude-fireworks-kimi-k3p1-pro",
+      "fireworksModel": "accounts/fireworks/models/kimi-k3p1-pro",
+      "fireworksResponsesApi": true,
+      "subscription": false,
+      "context": "1M",
+      "inPerM": 2,
+      "cacheReadPerM": 0.2,
+      "outPerM": 10,
+      "ioPerM": 4.0,
+      "vision": {
+        "image": true
+      }
+    },
+    {
+      "id": "Kimi K3.1 Pro Ultra-fast Fireworks",
+      "label": "Kimi K3.1 Pro Ultra-fast (Fireworks)",
+      "provider": "fireworks",
+      "runtimeModel": "claude-fireworks-kimi-k3p1-pro-ultrafast",
+      "fireworksModel": "accounts/fireworks/routers/kimi-k3p1-pro-ultrafast",
+      "fireworksResponsesApi": true,
+      "subscription": false,
+      "context": "1M",
+      "inPerM": 5,
+      "cacheReadPerM": 0.5,
+      "outPerM": 25,
+      "ioPerM": 10.0,
+      "vision": {
+        "image": true
+      }
+    },
+    {
+      "id": "MiniMax M3 Fireworks",
+      "label": "MiniMax M3 (Fireworks)",
+      "provider": "fireworks",
+      "runtimeModel": "claude-fireworks-minimax-m3",
+      "fireworksModel": "accounts/fireworks/models/minimax-m3",
+      "fireworksResponsesApi": false,
+      "subscription": false,
+      "context": "512K",
+      "inPerM": 0.3,
+      "cacheReadPerM": 0.06,
+      "outPerM": 1.2,
+      "ioPerM": 0.525,
+      "vision": {
+        "image": false
+      }
+    },
+    {
+      "id": "MiniMax M3.1 Flash Fireworks",
+      "label": "MiniMax M3.1 Flash (Fireworks)",
+      "provider": "fireworks",
+      "runtimeModel": "claude-fireworks-minimax-m3p1-flash",
+      "fireworksModel": "accounts/fireworks/models/minimax-m3p1-flash",
+      "fireworksResponsesApi": false,
+      "subscription": false,
+      "context": "1M",
+      "inPerM": 0.15,
+      "cacheReadPerM": 0.015,
+      "outPerM": 0.6,
+      "ioPerM": 0.2625,
+      "vision": {
+        "image": true
+      }
+    },
+    {
+      "id": "MiniMax M4 Fireworks",
+      "label": "MiniMax M4 (Fireworks)",
+      "provider": "fireworks",
+      "runtimeModel": "claude-fireworks-minimax-m4",
+      "fireworksModel": "accounts/fireworks/models/minimax-m4",
+      "fireworksResponsesApi": false,
+      "subscription": false,
+      "context": "1M",
+      "inPerM": 0.8,
+      "cacheReadPerM": 0.05,
+      "outPerM": 3.1,
+      "ioPerM": 1.375,
+      "vision": {
+        "image": true
+      }
+    },
+    {
+      "id": "MiniMax M4 1209 Fireworks",
+      "label": "MiniMax M4 1209 (Fireworks)",
+      "provider": "fireworks",
+      "runtimeModel": "claude-fireworks-minimax-m4-1209",
+      "fireworksModel": "accounts/fireworks/models/minimax-m4-1209",
+      "fireworksResponsesApi": false,
+      "subscription": false,
+      "context": "1M",
+      "vision": {
+        "image": true
+      }
+    },
+    {
+      "id": "Muse Spark Open Fireworks",
+      "label": "Muse Spark Open (Fireworks)",
+      "provider": "fireworks",
+      "runtimeModel": "claude-fireworks-muse-spark-open",
+      "fireworksModel": "accounts/fireworks/models/muse-spark-open",
+      "fireworksResponsesApi": true,
+      "subscription": false,
+      "context": "1M",
+      "vision": {
+        "image": true
+      }
+    },
+    {
+      "id": "Nemotron 3 Ultra NVFP4 Fireworks",
+      "label": "Nemotron 3 Ultra NVFP4 (Fireworks)",
+      "provider": "fireworks",
+      "runtimeModel": "claude-fireworks-nemotron-3-ultra-nvfp4",
+      "fireworksModel": "accounts/fireworks/models/nemotron-3-ultra-nvfp4",
+      "fireworksResponsesApi": true,
+      "subscription": false,
+      "context": "256K",
+      "inPerM": 0.6,
+      "cacheReadPerM": 0.12,
+      "outPerM": 2.4,
+      "ioPerM": 1.05,
+      "vision": {
+        "image": false
+      }
+    },
+    {
+      "id": "Nemotron Lightning 3.5 30B A3B Fireworks",
+      "label": "Nemotron Lightning 3.5 30B A3B (Fireworks)",
+      "provider": "fireworks",
+      "runtimeModel": "claude-fireworks-nemotron-lightning-3p5-30b-a3b",
+      "fireworksModel": "accounts/fireworks/models/nemotron-lightning-3p5-30b-a3b",
+      "fireworksResponsesApi": true,
+      "subscription": false,
+      "context": "256K",
+      "inPerM": 0.05,
+      "cacheReadPerM": 0.01,
+      "outPerM": 0.2,
+      "ioPerM": 0.0875,
+      "vision": {
+        "image": false
+      }
+    },
+    {
+      "id": "Qwen 3.8 2.4T A95B Fireworks",
+      "label": "Qwen 3.8 2.4T A95B (Fireworks)",
+      "provider": "fireworks",
+      "runtimeModel": "claude-fireworks-qwen3p8-2p4t-a95b",
+      "fireworksModel": "accounts/fireworks/models/qwen3p8-2p4t-a95b",
+      "fireworksResponsesApi": true,
+      "subscription": false,
+      "context": "256K",
+      "vision": {
+        "image": false
+      }
+    },
+    {
+      "id": "Qwen 3.8 Max Fireworks",
+      "label": "Qwen 3.8 Max (Fireworks)",
+      "provider": "fireworks",
+      "runtimeModel": "claude-fireworks-qwen3p8-max",
+      "fireworksModel": "accounts/fireworks/models/qwen3p8-max",
+      "context": "—",
+      "fireworksResponsesApi": true,
+      "subscription": false,
+      "inPerM": 2,
+      "cacheReadPerM": 0.25,
+      "outPerM": 6,
+      "ioPerM": 3.0,
+      "vision": {
+        "image": true
+      }
+    },
+    {
+      "id": "Qwen 4 Max Fireworks",
+      "label": "Qwen 4 Max (Fireworks)",
+      "provider": "fireworks",
+      "runtimeModel": "claude-fireworks-qwen4-max",
+      "fireworksModel": "accounts/fireworks/models/qwen4-max",
+      "fireworksResponsesApi": true,
+      "subscription": false,
+      "context": "1M",
+      "inPerM": 1.5,
+      "cacheReadPerM": 0.075,
+      "outPerM": 4.5,
+      "ioPerM": 2.25,
       "vision": {
         "image": true
       }
